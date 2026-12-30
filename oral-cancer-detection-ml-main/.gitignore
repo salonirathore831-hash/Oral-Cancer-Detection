@@ -59,3 +59,17 @@ Jupyter files
 Python environment files
 
 .env
+# Python virtual environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter files
+.ipynb_checkpoints/
+# Exclude large oral cancer dataset
+Model Files/Oral Cancer Final Dataset/

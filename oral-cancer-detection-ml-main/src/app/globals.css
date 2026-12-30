@@ -1,21 +1,105 @@
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+/* =================================
+   ORAL CANCER DETECTION
+   BLUE MEDICAL AI THEME
+================================= */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #F8FAFC;
+  --foreground: #082B5C;
+
+  --dark-navy: #082B5C;
+  --royal-blue: #145DA0;
+  --sky-blue: #69BDEB;
+  --light-blue: #D9EFFA;
+  --teal-blue: #159EAD;
+
+  --pure-white: #FFFFFF;
+  --muted-text: #64748B;
+  --border-color: #D9EAF4;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  color: var(--foreground);
+  margin: 0;
+  min-height: 100vh;
   background: var(--background);
+  color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Text selection */
+
+::selection {
+  background: var(--sky-blue);
+  color: var(--dark-navy);
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--sky-blue);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--royal-blue);
+}
+
+/* Reusable card */
+
+.theme-card {
+  background: var(--pure-white);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(8, 43, 92, 0.06);
+}
+
+/* Primary button */
+
+.theme-button {
+  background: var(--royal-blue);
+  color: var(--pure-white);
+  border: none;
+  border-radius: 10px;
+  padding: 12px 24px;
+  transition: all 0.3s ease;
+}
+
+.theme-button:hover {
+  background: var(--dark-navy);
+  transform: translateY(-2px);
+}
+
+/* Inputs */
+
+input,
+textarea,
+select {
+  color: var(--dark-navy);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline-color: var(--royal-blue);
 }

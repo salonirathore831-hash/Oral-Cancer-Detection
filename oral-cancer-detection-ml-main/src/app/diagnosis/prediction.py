@@ -7,7 +7,7 @@ import io
 
 app = Flask(__name__)
 CORS(app)
-
+import os
 model = tf.keras.models.load_model('final_mobilenet_model.keras')
 @app.route('/')
 def home():
